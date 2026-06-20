@@ -52,7 +52,7 @@
 		"minimatch": "^10.2.3",
 		"proper-lockfile": "^4.1.2",
 		"typebox": "^1.1.24",
-		"undici": "^7.19.1",
+		"undici": "^7.28.0",
 		"yaml": "^2.8.2"
 	},
 	"overrides": {
@@ -72,7 +72,7 @@
 		"@types/proper-lockfile": "^4.1.4",
 		"shx": "^0.4.0",
 		"typescript": "^5.7.3",
-		"vitest": "^3.2.4"
+		"vitest": "^3.2.6"
 	},
 	"keywords": [
 		"coding-agent",
